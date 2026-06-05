@@ -1,0 +1,33 @@
+{
+  "name": "mimo-understand-image-mcp",
+  "version": "0.1.0",
+  "description": "Claude Code MCP server for image understanding with Xiaomi MiMo v2.5.",
+  "type": "module",
+  "bin": {
+    "mimo-understand-image-mcp": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "doctor": "node scripts/doctor.js",
+    "setup": "node scripts/setup.js",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ]
+}
